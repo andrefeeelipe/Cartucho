@@ -1,4 +1,5 @@
 ### Novidades
+- A abertura agora preenche a tela inteira em qualquer celular
 - Logo novo e abertura animada ao abrir o app
 - O app avisa quando sai versão nova e atualiza sozinho
 - Versão para Linux (AppImage)
