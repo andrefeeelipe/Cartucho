@@ -472,6 +472,7 @@ jobs:
       - name: Autoteste no Linux (tela inicial, sem placa de vídeo)
         continue-on-error: true
         run: |
+          set +e
           export SDL_AUDIODRIVER=dummy LIBGL_ALWAYS_SOFTWARE=1
           timeout 180 xvfb-run -a -s "-screen 0 1280x800x24" ./AppDir/AppRun --autoteste-inicio; code=$?
           echo "código de saída: $code"
