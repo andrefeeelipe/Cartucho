@@ -16,7 +16,7 @@ Sabe aqueles videogames de antigamente, como o Super Nintendo, o Mega Drive e o 
 
 ---
 
-## Novidades (versão 1.0.91)
+## Novidades (versão 1.0.92)
 
 Pense no Cartucho como uma caixa de brinquedos que fica melhor a cada versão. Veja o que mudou:
 
