@@ -16,10 +16,12 @@ Sabe aqueles videogames de antigamente, como o Super Nintendo, o Mega Drive e o 
 
 ---
 
-## Novidades (versão 1.0.92)
+## Novidades
 
 Pense no Cartucho como uma caixa de brinquedos que fica melhor a cada versão. Veja o que mudou:
 
+- **Voltar no tempo.** Às vezes um jogo bem antigo trava ou volta sozinho pro comecinho. Quase sempre a culpa é da cópia do jogo (pirata ou quebrada), não do Cartucho. Agora o app guarda seu jogo escondidinho a cada poucos segundos. Se o jogo der essa zebra, abra o menu e toque em **Voltar no tempo**: você volta pra onde estava, quase sem perder nada. Vale nos consoles mais leves, como o Game Boy Advance.
+- **Aviso de cópia estranha.** Ao abrir um jogo de Game Boy Advance, o Cartucho dá uma olhada rápida na cópia. Se ela parecer pirata ou quebrada, ele te avisa, porque esse tipo de cópia costuma travar. Ele não conserta a cópia, só avisa para você procurar uma original.
 - **Cara nova.** O ícone agora é um cartucho cinza sobre um quadrado roxo, com quatro bolinhas coloridas no meio: azul, vermelha, amarela e verde, sempre nessa ordem, girando como o ponteiro do relógio.
 - **Abertura animada.** Quando você abre o app, o cartucho cai na tela, encaixa, as bolinhas acendem uma por uma e aparece o nome *Cartucho*. Dura uns segundos. Quer pular? É só tocar na tela ou apertar qualquer botão.
 - **O app avisa quando tem versão nova.** Aparece uma janelinha dizendo "Tem versão nova do Cartucho". Você escolhe: **Atualizar agora** (ele baixa e instala sozinho) ou **Depois**. Seus jogos e saves não somem.
