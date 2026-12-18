@@ -181,6 +181,9 @@ jobs:
       - name: Baixar o código
         uses: actions/checkout@v4
 
+      - name: Garantir o unzip (o runner Windows nem sempre traz)
+        run: command -v unzip >/dev/null 2>&1 || choco install -y --no-progress unzip
+
       - name: Extrair o código-fonte (se enviado como .zip)
         run: |
           if [ -f cartucho-src.zip ]; then
